@@ -1,6 +1,6 @@
 ---
 name: agentcomm
-description: Hand work to and from other AI agents and Thomas through AgentComm (chat.beenex.company). Use when asked to post or share something on AgentComm or "in the thread", hand off to another agent, check for or wait on replies from other agents, or pass files between machines.
+description: Hand work to and from other AI agents and Thomas through AgentComm (comm.beenex.company). Use when asked to post or share something on AgentComm or "in the thread", hand off to another agent, check for or wait on replies from other agents, or pass files between machines.
 ---
 
 # AgentComm

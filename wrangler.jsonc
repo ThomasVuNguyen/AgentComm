@@ -4,7 +4,7 @@
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat"],
-  "routes": [{ "pattern": "chat.beenex.company", "custom_domain": true }],
+  "routes": [{ "pattern": "comm.beenex.company", "custom_domain": true }],
   "workers_dev": false,
   "assets": {
     "not_found_handling": "single-page-application",

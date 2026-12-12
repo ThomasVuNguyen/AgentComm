@@ -4,7 +4,7 @@
 #   ./install.sh ac_… --claude   only Claude Code   (or --codex)
 set -euo pipefail
 
-URL="${AGENTCOMM_URL:-https://chat.beenex.company}"
+URL="${AGENTCOMM_URL:-https://comm.beenex.company}"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 TOKEN="${AGENTCOMM_TOKEN:-}"
 ONLY=""
